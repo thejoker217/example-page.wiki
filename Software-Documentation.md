@@ -36,6 +36,24 @@ The Calculator is a control used for performing mathematical calculations.
 |------------|-----------------------------|
 |ValueChanged|Raised when the Value changes|
 
+***
+### HOW TO SUM UP THE PRICE OF COKE PLUS THE PRICE OF BREAD.
+
+|PRODUCT|PRICE|
+|-------|-----|
+|COKE   |10 PESOS
+|BREAD  |5 PESOS
+
+**1.** FIRST THING TO DO IS OPEN YOUR CALCULATOR APPLICATION. 
+
+**2.** SECOND THING IS SUM THE PRICE OF THE COKE WHICH IS 10 AND THE BREAD IS 5 PESOS.
+
+**3.** THIRD THING IS PRES 10 IN THE CALCULATOR KEYBOARD AND PRESS THE OPERATION ADDITION/+ THEN PRESS THE 5 THEN PRESS THE EQUAL/= SIGN.
+
+**4.** THE RESULT WILL BE DISPLAY IN THE SCREEN WHIH IS 15 PESOS IN TOTAL.
+
+
+
 
 
 
