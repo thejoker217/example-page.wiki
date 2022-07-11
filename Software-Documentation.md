@@ -36,7 +36,7 @@ The Calculator is a control used for performing mathematical calculations.
 |------------|-----------------------------|
 |ValueChanged|Raised when the Value changes|
 
-***
+*******
 ### HOW TO SUM UP THE PRICE OF COKE PLUS THE PRICE OF BREAD.
 
 |PRODUCT|PRICE|
