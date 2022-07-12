@@ -6,14 +6,22 @@ The Calculator is a control used for performing mathematical calculations.
 
 ## Features
 
-**Basic Math Functions**
+**Basic Calculator Functions**
   
-**Memory Operations**
-* Clear
-* Store
-* Recall
-* Add(M+)
-* Subtract (M-)
+* mc = Memory Clear
+* m+ = Memory Plus
+* m- = Memory Minus
+* mr = Memory Recall
+* CE = Clear Entry
+* AC = All Clear
+* √x = Square Root
+* +/- = Plus/Minus
+* π = Pi
+* x² = Square:
+* R2 = Round to 2 Decimals
+* R0 = Round to 0 Decimals
+* % = Percent
+* Delete/Backspace --> deletes one character at a time from the right end of the display.
 
 **Mouse and Keyboard support**
 ## Properties
