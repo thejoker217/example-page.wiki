@@ -1,12 +1,12 @@
  <h1>Welcome To My Page</h1>
 
 ### TABLE OF CONTENTS
-* [TABLE](Table)
+* [TABLE](TABLE)
 * [IMAGE](Image)
 * [Contact Us](link)
 
 <h2>Allan R. Patigdas Jr.</h2>
-
+TABLE
 |  SPORT   |  HOBBIE |
 |----------|---------|
 |Basketball| Eating  |
