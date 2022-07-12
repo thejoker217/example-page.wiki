@@ -1,4 +1,11 @@
 # Calculator
+**TABLE OF CONTENTS**
+
+*BASIC CALCULATOR OPERATION
+
+*BASIC CALCULATOR FUNCTION
+
+*SUM UP THE PRICE OF COKE PLUS THE PRICE OF BREAD  
 
 The Calculator is a control used for performing mathematical calculations.
 
