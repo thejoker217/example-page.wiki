@@ -2,7 +2,7 @@
 
 The Calculator is a control used for performing mathematical calculations.
 
-<img src="https://github.com/thejoker217/example-page/blob/main/Calculator_calculator.jpg" width="250" height="250"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/calculators_math_basic.png" width="250" height="250"/>
 
 ## Features
 
