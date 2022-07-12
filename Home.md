@@ -7,6 +7,7 @@
 
 <h2>Allan R. Patigdas Jr.</h2>
 TABLE
+
 |  SPORT   |  HOBBIE |
 |----------|---------|
 |Basketball| Eating  |
