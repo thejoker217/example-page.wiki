@@ -1,7 +1,7 @@
 # Calculator
 **TABLE OF CONTENTS**
 
-* [BASIC CALCULATOR OPERATION](##**BasicCalculatorOperation**)
+* [BASIC CALCULATOR OPERATION](##BasicCalculatorOperation)
 
 * [BASIC CALCULATOR FUNCTION](##BasicCalculatorFunction)
 
