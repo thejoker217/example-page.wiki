@@ -1,9 +1,9 @@
  <h1>Welcome To My Page</h1>
 
 ### TABLE OF CONTENTS
-* [Table](###TABLE)
-* [Image](###IMAGE)
-* [Contact Us](Contact-us)
+1. [Table](###TABLE)
+2. [Image](###IMAGE)
+3. [Contact Us](Contact-us)
 
 <h2>Allan R. Patigdas Jr.</h2>
 
