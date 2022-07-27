@@ -1,18 +1,19 @@
  <h1>Welcome To My Page</h1>
 
 ### TABLE OF CONTENTS
-* [Table](TABLE)
-* [Image](IMAGE)
+* [Table](###TABLE)
+* [Image](###IMAGE)
 * [Contact Us](link)
 
 <h2>Allan R. Patigdas Jr.</h2>
-TABLE
+
+### TABLE
 
 |  SPORT   |  HOBBIE |
 |----------|---------|
 |Basketball| Eating  |
 
-IMAGE
+### IMAGE
 
 <img src="https://github.com/thejoker217/example-page/blob/main/1126218.jpg" width="250" height="250"/>
 
