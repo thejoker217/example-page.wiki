@@ -10,7 +10,7 @@
 
 
 ### ABOUT 
-This system name rerun restaurant ordering system so this system is all about ordering food for delivery, pick up, take out. The Operation hours is 10:00 AM - 6:00 PM. Accepting orders form 9:00 AM - 5:00. PM And this system has 2 type's of menu you can see set A and set B you'll see there in set A have like Tinapa roll, Shrimp salted egg, Bicol express, etc. And in the set B have Sisig, Squid in olive oil, Kare-Kare beef, etc. Both set A and B have Free 1.5 soft drinks in every order and they have 2 size which is medium price 1500 and large 1900. And this system require you to input your Name, Address, Contact No. so that the rider will not going to the wrong way. And they have 2 type's of payment method which is paying through Gcash or Cash on delivery (COD).
+This system name rerun restaurant ordering system so this system is all about ordering food for delivery, pick up, take out. The Operation hours is 10:00 AM - 6:00 PM. Accepting orders form 9:00 AM - 5:00. PM And this system has 2 type's of menu you can see set A and set B you'll see there in set A have like Tinapa roll, Shrimp salted egg, Bicol express, etc. And in the set B have Sisig, Squid in olive oil, Kare-Kare beef, etc. Both set A and B have Free 1.5 soft drinks in every order and they have 2 size which is medium price 1500 and large 1900. And this system require you to input your Name, Address, Contact No. so that the rider will not going to the wrong way. And they have 2 type's of payment method which is paying through Gcash or Cash on delivery (COD). So for the gcash payment u need to contact our fb page which is @ReRunrestaurantordays for your gcash number.
 
 ## FEATURES
 * Easy to Access
