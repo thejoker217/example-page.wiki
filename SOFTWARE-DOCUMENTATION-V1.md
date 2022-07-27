@@ -2,8 +2,8 @@
 
 ### TABLE OF CONTENTS
 1. [ABOUT](###ABOUT)
-2. [HOW TO ORDER](##HOW-TO-ORDER)
-3. [FEATURES](##FEATURES)
+2. [FEATURES](##FEATURES)
+3. [HOW TO ORDER](##HOW-TO-ORDER)
 
 ## RERUN RESTAURANT
 <img src="https://github.com/thejoker217/example-page/blob/main/FRONT%20PAGE%20.jpg" width="300" height="350"/>
