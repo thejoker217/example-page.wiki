@@ -3,7 +3,7 @@
 ### TABLE OF CONTENTS
 * [Table](###TABLE)
 * [Image](###IMAGE)
-* [Contact Us](link)
+* [Contact Us](Contact-us)
 
 <h2>Allan R. Patigdas Jr.</h2>
 
