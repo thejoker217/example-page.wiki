@@ -21,6 +21,14 @@ This system name rerun restaurant ordering system so this system is all about or
 2. Second is to click the Menu button in the front page
 <img src="https://github.com/thejoker217/example-page/blob/main/1.jpg" width="300" height="350"/>
 
+3. Third put check on the box if you want to order that food just choose between Set A or B
+<img src="https://github.com/thejoker217/example-page/blob/main/2.jpg" width="300" height="350"/>
+
+4. Fourth Input your Name, Address, Contact No.
+<img src="https://github.com/thejoker217/example-page/blob/main/3.jpg" width="300" height="350"/> 
+
+5. Fifth choose payment method and input your money
+<img src="https://github.com/thejoker217/example-page/blob/main/6.jpg" width="300" height="350"/>
 
     
  
