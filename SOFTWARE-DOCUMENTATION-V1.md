@@ -25,7 +25,7 @@ This system name rerun restaurant ordering system so this system is all about or
 <img src="https://github.com/thejoker217/example-page/blob/main/2.jpg" width="200" height="250"/>
 
 4.  Input your Name, Address, Contact No.
-<img src="https://github.com/thejoker217/example-page/blob/main/3.jpg"width="200" height="250"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/3.jpg" width="200" height="250"/>
 
 5.  choose payment method and input your money
 <img src="https://github.com/thejoker217/example-page/blob/main/5.jpg" width="200" height="250"/>
@@ -35,5 +35,13 @@ This system name rerun restaurant ordering system so this system is all about or
 
 7. If you want to cancel your order click exit
 <img src="https://github.com/thejoker217/example-page/blob/main/7.jpg" width="200" height="250"/>
+
+## FEATURES
+* Easy to Access
+* Easy order placement
+* Can order online
+* Can order Food as many as you want
+* Can pay Using Gcash or Cash on delivery (COD)
+
     
  
