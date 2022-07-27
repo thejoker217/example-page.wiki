@@ -28,7 +28,7 @@ This system name rerun restaurant ordering system so this system is all about or
 <img src="https://github.com/thejoker217/example-page/blob/main/3.jpg" width="300" height="350"/> 
 
 5. Fifth choose payment method and input your money
-<img src="https://github.com/thejoker217/example-page/blob/main/6.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/5.jpg" width="300" height="350"/>
 
     
  
