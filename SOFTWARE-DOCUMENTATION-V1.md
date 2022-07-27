@@ -17,5 +17,9 @@ This system name rerun restaurant ordering system so this system is all about or
 
 1. First thing to do is open the system
 <img src="https://github.com/thejoker217/example-page/blob/main/FRONT%20PAGE%20.jpg" width="300" height="350"/>
+2. Second is to click the Menu button in the front page
+![2](https://user-images.githubusercontent.com/108638346/181149168-a270ceaa-72db-489c-9b63-df5bb66ceebb.jpg)
+
+
     
  
