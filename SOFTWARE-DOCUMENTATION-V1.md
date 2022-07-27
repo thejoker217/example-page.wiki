@@ -16,6 +16,6 @@ This system name rerun restaurant ordering system so this system is all about or
 ## HOW TO ORDER 
 
 1. First thing to do is open the system
-
+<img src="https://github.com/thejoker217/example-page/blob/main/FRONT%20PAGE%20.jpg" width="300" height="350"/>
     
  
