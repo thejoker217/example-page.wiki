@@ -16,24 +16,24 @@ This system name rerun restaurant ordering system so this system is all about or
 ## HOW TO ORDER 
 
 1. open the system
-<img src="https://github.com/thejoker217/example-page/blob/main/FRONT%20PAGE%20.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/FRONT%20PAGE%20.jpg" width="200" height="250"/>
 
 2.  is to click the Menu button in the front page
-<img src="https://github.com/thejoker217/example-page/blob/main/1.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/1.jpg" width="200" height="250"/>
 
 3. put check on the box if you want to order that food just choose between Set A or B
-<img src="https://github.com/thejoker217/example-page/blob/main/2.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/2.jpg" width="200" height="250"/>
 
 4.  Input your Name, Address, Contact No.
-<img src="https://github.com/thejoker217/example-page/blob/main/3.jpg" width="300" height="350"/> 
+<img src="https://github.com/thejoker217/example-page/blob/main/3.jpg"width="200" height="250"/>
 
 5.  choose payment method and input your money
-<img src="https://github.com/thejoker217/example-page/blob/main/5.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/5.jpg" width="200" height="250"/>
 
 6.  If your done all of it then click check out
-<img src="https://github.com/thejoker217/example-page/blob/main/6.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/6.jpg" width="200" height="250"/>
 
 7. If you want to cancel your order click exit
-<img src="https://github.com/thejoker217/example-page/blob/main/7.jpg" width="300" height="350"/>
+<img src="https://github.com/thejoker217/example-page/blob/main/7.jpg" width="200" height="250"/>
     
  
