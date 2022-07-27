@@ -12,6 +12,13 @@
 ### ABOUT 
 This system name rerun restaurant ordering system so this system is all about ordering food for delivery, pick up, take out. The Operation hours is 10:00 AM - 6:00 PM. Accepting orders form 9:00 AM - 5:00. PM And this system has 2 type's of menu you can see set A and set B you'll see there in set A have like Tinapa roll, Shrimp salted egg, Bicol express, etc. And in the set B have Sisig, Squid in olive oil, Kare-Kare beef, etc. Both set A and B have Free 1.5 soft drinks in every order and they have 2 size which is medium price 1500 and large 1900. And this system require you to input your Name, Address, Contact No. so that the rider will not going to the wrong way. And they have 2 type's of payment method which is paying through Gcash or Cash on delivery (COD).
 
+## FEATURES
+* Easy to Access
+* Easy order placement
+* Can order online
+* Can order Food as many as you want
+* Can pay Using Gcash or Cash on delivery (COD)
+
 ## HOW TO ORDER 
 
 1. open the system
@@ -35,12 +42,7 @@ This system name rerun restaurant ordering system so this system is all about or
 7. If you want to cancel your order click exit
 <img src="https://github.com/thejoker217/example-page/blob/main/7.jpg" width="200" height="250"/>
 
-## FEATURES
-* Easy to Access
-* Easy order placement
-* Can order online
-* Can order Food as many as you want
-* Can pay Using Gcash or Cash on delivery (COD)
+
 
     
  
